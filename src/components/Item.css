@@ -1,0 +1,11 @@
+.inc-dec{
+    display: flex;
+    align-items: center;
+}
+.inc{
+    width: fit-content !important;
+    margin: auto 0;
+}
+.not-Found{
+    margin-left: 560px;
+}
